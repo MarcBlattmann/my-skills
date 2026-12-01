@@ -1,3 +1,3 @@
 # My Skills
 
-- **learn**: Learning mode that answers only with small hints and guiding questions, so you figure things out yourself.
+- [learn](learn/SKILL.md): Gives hints instead of answers, so you figure it out yourself.
